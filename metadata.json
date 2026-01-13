@@ -1,0 +1,9 @@
+{
+  "name": "PawMate - 宠物领养平台",
+  "description": "一个温馨且功能齐全的宠物领养社区应用。支持浏览待领养宠物、在线申请、发布送养信息以及即时聊天沟通。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
